@@ -31,13 +31,24 @@ L'application gère une hiérarchie de classes complexe pour les objets de la pi
 
 ---
 
-## 📖 Manuel d'Utilisation & Fonctionnalités
+## 🔎 Fonctionnalités Implémentées
 
-### Démarrage
+### Interface Utilisateur (GUI)
+L'interface a été conçue pour maximiser l'ergonomie via trois zones distinctes :
+- **Palette d'outils (Gauche)** : Création rapide d'objets et contrôles de zoom.
+- **Canvas Interactif (Centre)** : Zone de dessin vectoriel supportant le zoom, le scroll et le drag-and-drop.
+- **Inspecteur de Propriétés (Droite)** : Permet l'édition précise des coordonnées et dimensions.
 
-#### Option 1 : Double-cliquer sur le fichier JAR
-Si vous avez un fichier JAR (par exemple `equipe38.jar`), double-cliquez dessus pour lancer l'application directement.
+### Système de Gestion de Pièce
+* **Création Dynamique :** L'utilisateur peut définir des dimensions de pièce personnalisées.
+* **Validation Temps Réel :** Le système empêche physiquement la superposition d'objets (Collision Detection).
+* **Unités Impériales :** Gestion native des pieds et pouces avec conversion automatique.
 
-#### Option 2 : Ligne de commande
-```bash
-java -jar equipe38.jar
+### Modes d'Édition
+L'application sépare la logique en deux modes distincts (Pattern State) :
+1.  **Mode Architecture :** Placement des murs et des meubles.
+2.  **Mode Ingénierie (Fil) :** Installation du câblage chauffant avec validation des contraintes (orientation, offset).
+
+### Fonctionnalités Avancées
+* **Historique d'actions :** Système d'Annuler/Rétablir (Undo/Redo) via le pattern Command.
+* **Persistance :** Sauvegarde et chargement des plans (Sérialisation).
