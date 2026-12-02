@@ -1,5 +1,7 @@
 # HeatMyFloor - Planificateur de Planchers Chauffants 🏠🌡️
 
+*[English version](https://github.com/samy623/HeatMyFloor-Showcase)*
+
 > ⚠️ **Note Importante :** Ce projet a été réalisé dans un cadre académique. Pour des raisons d'intégrité et de propriété intellectuelle, le code source complet n'est pas public. Ce dépôt sert de démonstration technique de l'architecture, de l'interface et des algorithmes développés.
 
 ![Vue d'ensemble complexe](HeatMyFloor_Hexagon.png)
